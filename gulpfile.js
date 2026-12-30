@@ -1,4 +1,4 @@
-var gulp = require("gulp"), pug = require('gulp-pug-3'), runSequence = require('gulp4-run-sequence');;
+var gulp = require("gulp"), pug = require('gulp-pug-3');
 
 gulp.task('pugToHtml', () => {
    return gulp.src('src/*.pug')
@@ -18,10 +18,4 @@ gulp.task('copy', () => {
    .pipe(gulp.dest('dest'));
  });
 
-gulp.task('build', done => {
-   runSequence(
-     ['pugToHtml'],
-     ['copy'],
-     done
-   );
- });
+gulp.task('build', gulp.series('pugToHtml', 'copy'));
