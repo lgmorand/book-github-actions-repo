@@ -11,6 +11,8 @@ This project is useful for practicing how to:
 - upload generated files as workflow artifacts
 - work with a lightweight Node.js + Gulp project
 
+The file `.github/workflows/my-workflow-demo.yml` is a reference version of the first workflow built in the book. It only runs manually: to write your own, open the **Actions** tab and click **New workflow**.
+
 ## Getting started
 
 ### Prerequisites

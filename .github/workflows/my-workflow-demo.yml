@@ -1,12 +1,10 @@
-name: My first workflow
+# Reference version of the first workflow built in the book.
+# It only runs manually, so that it does not interfere with your own workflow.
+name: My demo workflow
 
 on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
-
   workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
